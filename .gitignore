@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.token
+*token*.json
+credentials*.json
+*.pem
+*.key
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
